@@ -1,20 +1,14 @@
-# Source-Code/
+# SoundSight (Flutter Source)
 
-The Flutter application lives here. All `flutter` commands run from this folder.
+Flutter source code for **SoundSight**, an Android accessibility application providing live speech-to-text captions, anonymous speaker labels, non-speech sound recognition, searchable/editable transcripts, adjustable text sizing, Light/Dark themes, High Contrast mode, and microphone privacy controls.
+
+See the root [../README.md](../README.md) for full documentation, permissions, architecture, and setup details.
+
+## Common Commands
 
 ```powershell
-cd Source-Code
 flutter pub get
-flutter run -d chrome --web-port=8080
-flutter run            # Android device / emulator
+flutter analyze
+flutter test
 flutter build apk --release
 ```
-
-## Starting a new project here
-
-If this folder is empty, scaffold the app in place:
-
-```powershell
-flutter create . --project-name <your_app> --org com.example --platforms=android,web
-```
-

@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer subtle cyan ring representing acoustic waves -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z"
+        android:strokeColor="#00C4E0"
+        android:strokeWidth="3.5"
+        android:fillColor="#132E52" />
+    <!-- Five crisp white & cyan sound-wave bars inside eye-like emblem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,50 L36,58 A2,2 0 0,0 40,58 L40,50 A2,2 0 0,0 36,50 Z" />
+    <path
+        android:fillColor="#00C4E0"
+        android:pathData="M44,42 L44,66 A2,2 0 0,0 48,66 L48,42 A2,2 0 0,0 44,42 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,36 L52,72 A2,2 0 0,0 56,72 L56,36 A2,2 0 0,0 52,36 Z" />
+    <path
+        android:fillColor="#00C4E0"
+        android:pathData="M60,44 L60,64 A2,2 0 0,0 64,64 L64,44 A2,2 0 0,0 60,44 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,49 L68,59 A2,2 0 0,0 72,59 L72,49 A2,2 0 0,0 68,49 Z" />
+    <!-- Caption bar accent beneath waveform -->
+    <path
+        android:fillColor="#00C4E0"
+        android:pathData="M40,83 L68,83 A2,2 0 0,1 68,87 L40,87 A2,2 0 0,1 40,83 Z" />
+</vector>
